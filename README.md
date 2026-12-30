@@ -1,6 +1,6 @@
 # celeste-like
 
-A game I made during my object oriented programing class
+A game I made during my object oriented programming class
 
 ## Status
 

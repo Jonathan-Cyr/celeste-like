@@ -25,5 +25,6 @@ Still in early development (V0.1)
 |---------------|------------------|
 | Move          | A / D            |
 | Jump          | W                |
+| full screen   | f                |
 | Fire          | Left click       |
 | Detonate      | Right click      |
